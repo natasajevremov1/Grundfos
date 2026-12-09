@@ -1,0 +1,19 @@
+[
+    {
+        "id":1,
+        "line":"Line 1",
+        "startTime":"2026-12-08T08:00:00.000Z",
+        "endTime": "2026-12-08T09:30:00.000Z",
+        "cause": "Mechanical failture",
+        "comment": "Motor overheating"
+
+    },
+    {
+    "id": 2,
+    "line": "Line 2",
+    "startTime": "2026-12-08T10:00:00.000Z",
+    "endTime": null,
+    "cause": "Material shortage",
+    "comment": "Waiting for pump components"
+  }
+]
