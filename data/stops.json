@@ -21,5 +21,13 @@
     "startTime": "2026-12-04T01:01:00.000Z",
     "endTime": "2026-12-05T14:01:00.000Z",
     "cause": "Material shortage"
+  },
+  {
+    "id": 4,
+    "line": "Line 3",
+    "startTime": "2026-12-08T14:57:00.000Z",
+    "endTime": null,
+    "cause": "Material shortage",
+    "comment": "nbb"
   }
 ]
