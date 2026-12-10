@@ -51,3 +51,20 @@ Include prompts used with ChatGPT, GitHub Copilot and any other AI assistant.
 > In lib/stop-schema.ts, add custom error messages for the line and cause enums, so the API returns a readable message listing the allowed values.
 
 - Result: Added readable enum errors in `stop-schema.ts`: the line message lists Line 1, Line 2 and Line 3, the cause message lists all causes. Both are derived from `PRODUCTION_LINES` and `STOP_CAUSES`. Lint and `tsc --noEmit` passed. Reason for the prompt: while testing, the API error message for an invalid line was hard to read.
+
+## Prompt 4
+
+- Tool: GitHub Copilot Free (agent mode, VS Code)
+- Model: Auto (model selected automatically by GitHub Copilot Free)
+- Date: 2026-12-10
+- Prompt:
+
+> Read AGENTS.md and PROJECT_REQUIREMENTS.md. Now I need the summary part, only this, no UI yet.
+
+Make a function in lib/ that takes the stops and a date range (from, to) and returns total downtime per line (all 3 lines, even if one has 0) and downtime per cause sorted from the biggest to the smallest. Use the duration function we already have, so ongoing stops count until the end of the range or now, whichever is earlier. Pass now as a parameter so it can be tested.
+
+Also add a GET route for the summary that takes from and to, reads the stops through lib/stops-storage.ts (routes must not open the JSON file directly) and returns the summary. Return 400 with a clear message if from or to is missing or invalid.
+
+Then set up Vitest and put the tests in tests/. I want only 3 tests, not more: (1) a closed stop that is partly outside the range gets cut to the range, (2) an ongoing stop counts until the range end or now, the earlier one, (3) the cause summary is sorted from largest to smallest. Add an npm script "test", run the tests and tell me honestly what passed or failed. Explain briefly what you made and where.
+
+- Result: Added `stop-summary.ts` (downtime per line and per cause, sorted largest to smallest, includes zeros, uses `getStopDowntimeMilliseconds()` and takes `now` as a parameter), added `GET /api/summary?from&to` (400 for missing, invalid or reversed ranges, reads stops via `readAllStops()`), added `stop-summary.test.ts` with three tests and the `test` script. Vitest was pinned to 3.2.4 for compatibility with Node 20 types. `npm test` (3 passed), lint and `tsc --noEmit` passed.
