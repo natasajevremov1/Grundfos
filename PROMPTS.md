@@ -68,3 +68,16 @@ Also add a GET route for the summary that takes from and to, reads the stops thr
 Then set up Vitest and put the tests in tests/. I want only 3 tests, not more: (1) a closed stop that is partly outside the range gets cut to the range, (2) an ongoing stop counts until the range end or now, the earlier one, (3) the cause summary is sorted from largest to smallest. Add an npm script "test", run the tests and tell me honestly what passed or failed. Explain briefly what you made and where.
 
 - Result: Added `stop-summary.ts` (downtime per line and per cause, sorted largest to smallest, includes zeros, uses `getStopDowntimeMilliseconds()` and takes `now` as a parameter), added `GET /api/summary?from&to` (400 for missing, invalid or reversed ranges, reads stops via `readAllStops()`), added `stop-summary.test.ts` with three tests and the `test` script. Vitest was pinned to 3.2.4 for compatibility with Node 20 types. `npm test` (3 passed), lint and `tsc --noEmit` passed.
+
+## Prompt 5
+
+- Tool: GitHub Copilot Free (agent mode, VS Code)
+- Model: Auto (model selected automatically by GitHub Copilot Free)
+- Date: 2026-12-10
+- Prompt:
+
+Read AGENTS.md and PROJECT_REQUIREMENTS.md. Now I need the "See the stops" part, only this, don't touch the form on the home page or the summary.
+
+Make a page at app/stops/page.tsx that shows the list of stops, newest first, with a client component in components/StopList.tsx. Load the stops from GET /api/stops. Add filters: line (dropdown with "All lines" + the 3 lines) and a date range (two date inputs, from and to). Our API wants full ISO datetimes with the Z, so convert the dates before sending: from = start of that day, to = end of that day (23:59:59.999). Show line, start, end, cause and comment. A stop with no end time should show a badge "Ongoing" and a small input for the end time + a "Close" button that calls PATCH /api/stops/{id}. After closing, reload the list. If the server returns an error, show it to the user (the API returns the messages in details).
+
+Use plain elements and the classes already in app/globals.css (.filters, .error, .badge-ongoing, table). Don't add libraries. Don't change the API or lib/ files, and if you think something there has to change, tell me first. Run lint and npx tsc --noEmit and tell me honestly what passed or failed. Explain briefly what you made.
