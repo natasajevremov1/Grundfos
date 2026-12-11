@@ -345,3 +345,7 @@ Sačuvaj prompt u PROMPTS.md onako kako ga pošalješ, pa mi javi odgovor agenta
 
 
 Claude is AI and can make mistakes.
+
+daj mi samo uputstvo sad da isprobam fino aplikaciju nisam posle dodavanja seed i kad uradim clone da probam i dal radi
+
+da obrisala sam sljucajno prompts.md pa sam napravila novi i hocu taj novi u json su dodatim seed podaci kao sto je trazeno u zadatku a readme sam izmenila.ma ja sam krenulla da komitujem i onda sam pre commit a posle git add . dodala taj novi prompts.md  pa je to ostalo zaglavljeno i isto readme opet menjala nes
