@@ -76,7 +76,7 @@ Then set up Vitest and put the tests in tests/. I want only 3 tests, not more: (
 - Date: 2026-12-10
 - Prompt:
 
-Read AGENTS.md and PROJECT_REQUIREMENTS.md. Now I need the "See the stops" part, only this, don't touch the form on the home page or the summary.
+>Read AGENTS.md and PROJECT_REQUIREMENTS.md. Now I need the "See the stops" part, only this, don't touch the form on the home page or the summary.
 
 Make a page at app/stops/page.tsx that shows the list of stops, newest first, with a client component in components/StopList.tsx. Load the stops from GET /api/stops. Add filters: line (dropdown with "All lines" + the 3 lines) and a date range (two date inputs, from and to). Our API wants full ISO datetimes with the Z, so convert the dates before sending: from = start of that day, to = end of that day (23:59:59.999). Show line, start, end, cause and comment. A stop with no end time should show a badge "Ongoing" and a small input for the end time + a "Close" button that calls PATCH /api/stops/{id}. After closing, reload the list. If the server returns an error, show it to the user (the API returns the messages in details).
 
@@ -89,4 +89,13 @@ Use plain elements and the classes already in app/globals.css (.filters, .error,
 - Date: 2026-12-10
 - Prompt:
 
-Read AGENTS.md and PROJECT_REQUIREMENTS.md. look what i didi for summary and add the rest for that part application (third part )
+>Read AGENTS.md and PROJECT_REQUIREMENTS.md. look what i didi for summary and add the rest for that part application (third part )
+
+## Prompt 7
+
+- Tool: GitHub Copilot Free (agent mode, VS Code)
+- Model: Auto (model selected automatically by GitHub Copilot Free)
+- Date: 2026-12-10
+- Prompt:
+
+>following the pattern of my examples, add seed data up to 30.

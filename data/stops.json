@@ -1,33 +1,240 @@
 [
   {
-    "id": 1,
+  "id": 1,
+  "line": "Line 2",
+  "startTime": "2026-12-05T11:43:00.000Z",
+  "endTime": "2026-12-05T14:52:00.000Z",
+  "cause": "Material shortage",
+  "comment": "Waiting for pump components"
+},
+{
+  "id": 2,
+  "line": "Line 2",
+  "startTime": "2026-12-01T08:00:00.000Z",
+  "endTime": "2026-12-01T08:50:00.000Z",
+  "cause": "Changeover",
+  "comment": "Switch to the larger pump housing"
+},
+{
+  "id": 3,
+  "line": "Line 3",
+  "startTime": "2026-12-04T09:00:00.000Z",
+  "endTime": "2026-12-04T10:10:00.000Z",
+  "cause": "Material shortage"
+},
+{
+  "id": 4,
+  "line": "Line 1",
+  "startTime": "2026-12-10T12:30:00.000Z",
+  "endTime": "2026-12-10T13:20:00.000Z",
+  "cause": "Quality issue"
+},
+  {
+    "id": 5,
     "line": "Line 1",
-    "startTime": "2026-12-08T08:00:00.000Z",
-    "endTime": "2026-12-08T09:30:00.000Z",
+    "startTime": "2026-12-01T06:15:00.000Z",
+    "endTime": "2026-12-01T07:05:00.000Z",
     "cause": "Mechanical failure",
-    "comment": "Motor overheating"
+    "comment": "Conveyor belt motor stopped"
   },
   {
-    "id": 2,
+    "id": 6,
+    "line": "Line 3",
+    "startTime": "2026-12-01T09:20:00.000Z",
+    "endTime": "2026-12-01T10:35:00.000Z",
+    "cause": "Changeover",
+    "comment": "Changed tooling for the next pump model"
+  },
+  {
+    "id": 7,
     "line": "Line 2",
-    "startTime": "2026-12-08T10:00:00.000Z",
-    "endTime": null,
-    "cause": "Material shortage",
-    "comment": "Waiting for pump components"
+    "startTime": "2026-12-02T07:10:00.000Z",
+    "endTime": "2026-12-02T07:42:00.000Z",
+    "cause": "Quality issue",
+    "comment": "Pressure test failure on a pump housing"
   },
   {
-    "id": 3,
-    "line": "Line 3",
-    "startTime": "2026-12-04T01:01:00.000Z",
-    "endTime": "2026-12-05T14:01:00.000Z",
-    "cause": "Material shortage"
+    "id": 8,
+    "line": "Line 1",
+    "startTime": "2026-12-02T11:05:00.000Z",
+    "endTime": "2026-12-02T12:25:00.000Z",
+    "cause": "Material shortage",
+    "comment": "Late delivery of seal kits"
   },
   {
-    "id": 4,
+    "id": 9,
     "line": "Line 3",
-    "startTime": "2026-12-08T14:57:00.000Z",
-    "endTime": null,
+    "startTime": "2026-12-02T14:30:00.000Z",
+    "endTime": "2026-12-02T15:15:00.000Z",
+    "cause": "Mechanical failure",
+    "comment": "Sensor on the inlet station required adjustment"
+  },
+  {
+    "id": 10,
+    "line": "Line 2",
+    "startTime": "2026-12-03T05:45:00.000Z",
+    "endTime": "2026-12-03T06:10:00.000Z",
+    "cause": "Planned maintenance",
+    "comment": "Lubrication of assembly fixtures"
+  },
+  {
+    "id": 11,
+    "line": "Line 1",
+    "startTime": "2026-12-03T08:00:00.000Z",
+    "endTime": "2026-12-03T08:55:00.000Z",
+    "cause": "Changeover",
+    "comment": "Switched impeller assembly fixture"
+  },
+  {
+    "id": 12,
+    "line": "Line 3",
+    "startTime": "2026-12-03T13:20:00.000Z",
+    "endTime": "2026-12-03T14:50:00.000Z",
+    "cause": "Other",
+    "comment": "Power interruption in the final test station"
+  },
+  {
+    "id": 13,
+    "line": "Line 1",
+    "startTime": "2026-12-04T06:30:00.000Z",
+    "endTime": "2026-12-04T07:20:00.000Z",
+    "cause": "Mechanical failure",
+    "comment": "Hydraulic fitting leak"
+  },
+  {
+    "id": 14,
+    "line": "Line 2",
+    "startTime": "2026-12-04T10:10:00.000Z",
+    "endTime": "2026-12-04T11:40:00.000Z",
     "cause": "Material shortage",
-    "comment": "nbb"
+    "comment": "Missing pump shafts"
+  },
+  {
+    "id": 15,
+    "line": "Line 3",
+    "startTime": "2026-12-05T07:25:00.000Z",
+    "endTime": "2026-12-05T08:05:00.000Z",
+    "cause": "Quality issue",
+    "comment": "Rechecked shaft alignment measurements"
+  },
+  {
+    "id": 16,
+    "line": "Line 1",
+    "startTime": "2026-12-05T12:40:00.000Z",
+    "endTime": "2026-12-05T13:35:00.000Z",
+    "cause": "Planned maintenance",
+    "comment": "Preventive inspection of the press"
+  },
+  {
+    "id": 17,
+    "line": "Line 2",
+    "startTime": "2026-12-06T06:05:00.000Z",
+    "endTime": "2026-12-06T06:38:00.000Z",
+    "cause": "Other",
+    "comment": "Forklift blocked access to the work station"
+  },
+  {
+    "id": 18,
+    "line": "Line 3",
+    "startTime": "2026-12-06T09:15:00.000Z",
+    "endTime": "2026-12-06T10:45:00.000Z",
+    "cause": "Mechanical failure",
+    "comment": "Pump test bench lost pressure"
+  },
+  {
+    "id": 19,
+    "line": "Line 1",
+    "startTime": "2026-12-07T07:00:00.000Z",
+    "endTime": "2026-12-07T08:20:00.000Z",
+    "cause": "Changeover",
+    "comment": "Changed the motor mounting program"
+  },
+  {
+    "id": 20,
+    "line": "Line 2",
+    "startTime": "2026-12-07T10:30:00.000Z",
+    "endTime": "2026-12-07T11:12:00.000Z",
+    "cause": "Quality issue",
+    "comment": "Seal leak detected during inspection"
+  },
+  {
+    "id": 21,
+    "line": "Line 3",
+    "startTime": "2026-12-08T06:45:00.000Z",
+    "endTime": "2026-12-08T07:18:00.000Z",
+    "cause": "Material shortage",
+    "comment": "Missing terminal boxes for final assembly"
+  },
+  {
+    "id": 22,
+    "line": "Line 1",
+    "startTime": "2026-12-08T09:35:00.000Z",
+    "endTime": "2026-12-08T10:50:00.000Z",
+    "cause": "Mechanical failure",
+    "comment": "Conveyor chain needed tensioning"
+  },
+  {
+    "id": 23,
+    "line": "Line 2",
+    "startTime": "2026-12-08T13:10:00.000Z",
+    "endTime": "2026-12-08T14:05:00.000Z",
+    "cause": "Planned maintenance",
+    "comment": "Routine safety stop test"
+  },
+  {
+    "id": 24,
+    "line": "Line 3",
+    "startTime": "2026-12-09T05:50:00.000Z",
+    "endTime": "2026-12-09T06:44:00.000Z",
+    "cause": "Changeover",
+    "comment": "Prepared line for a new pump variant"
+  },
+  {
+    "id": 25,
+    "line": "Line 1",
+    "startTime": "2026-12-09T08:15:00.000Z",
+    "endTime": "2026-12-09T09:25:00.000Z",
+    "cause": "Quality issue",
+    "comment": "Dimensional check on outlet flanges"
+  },
+  {
+    "id": 26,
+    "line": "Line 2",
+    "startTime": "2026-12-09T12:05:00.000Z",
+    "endTime": "2026-12-09T12:48:00.000Z",
+    "cause": "Other",
+    "comment": "Short interruption from the air supply system"
+  },
+  {
+    "id": 27,
+    "line": "Line 3",
+    "startTime": "2026-12-10T06:20:00.000Z",
+    "endTime": "2026-12-10T07:35:00.000Z",
+    "cause": "Mechanical failure",
+    "comment": "Replacement of a worn drive belt"
+  },
+  {
+    "id": 28,
+    "line": "Line 1",
+    "startTime": "2026-12-10T09:10:00.000Z",
+    "endTime": "2026-12-10T10:05:00.000Z",
+    "cause": "Material shortage",
+    "comment": "Waiting for the next batch of motor housings"
+  },
+  {
+    "id": 29,
+    "line": "Line 2",
+    "startTime": "2026-12-10T14:25:00.000Z",
+    "endTime": null,
+    "cause": "Mechanical failure",
+    "comment": "Leak test machine is awaiting repair"
+  },
+  {
+    "id": 30,
+    "line": "Line 3",
+    "startTime": "2026-12-10T16:40:00.000Z",
+    "endTime": null,
+    "cause": "Planned maintenance",
+    "comment": "Calibrating the final test equipment"
   }
 ]
